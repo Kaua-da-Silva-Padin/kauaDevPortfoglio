@@ -1,0 +1,32 @@
+
+:root {
+    --darken: rgba(0,0,0,.2);
+}
+
+@media only screen and (max-width:768px) {
+    .d-flex {
+        flex-direction: column !important;
+    }
+    footer.d-flex, footer.d-flex * {
+        flex-direction: row !important;
+    }
+}
+
+#google_translate_element select {
+    border: 2px solid var(--darken) !important;
+    border-radius: 2% !important;
+    padding: .2rem !important;
+}
+
+#stackSection summary, #stackSection summary::-webkit-details-marker {
+  list-style: none;
+}
+
+/* Selects all siblings of a details element that is open */
+:has(> details[open]) > :not(details[open]) {
+    display: none;
+}
+
+details:not([open]) h6 {
+    display: none;
+}
